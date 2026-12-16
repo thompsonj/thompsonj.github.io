@@ -11,7 +11,7 @@ profile:
   image: headshot_2026.jpg
   image_circular: true # crops the image to make it circular
   more_info: >
-    <div style="font-size: 0.8rem;">
+    <div class="address" style="font-size: 0.8rem;">
     <p>School of Psychology and Neuroscience</p>
     <p>University of Glasgow</p>
     <p>62 Hillhead St, Glasgow</p>
