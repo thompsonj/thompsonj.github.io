@@ -2,7 +2,7 @@
 # the socials will be displayed in the order they are defined here
 # for more information, please refer to the documentation of jekyll-socials plugin: https://github.com/george-gca/jekyll-socials
 
-email: jessica.thompson@psy.ox.ac.uk # your email address
+email: jess.thompson@glasgow.ac.uk # your email address
 bluesky_url: https://bsky.app/profile/tsonj.bsky.social # your Bluesky profile URL
 scholar_userid: TJweLP0AAAAJ # your Google Scholar ID
 mastodon_username: neuromatch.social/@jess # your Mastodon instance + username

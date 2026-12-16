@@ -45,10 +45,8 @@ Schemes you could apply to include:
 
 ## How to get in touch
 
-Email me at [jessica.thompson@psy.ox.ac.uk](mailto:jessica.thompson@psy.ox.ac.uk). It helps if your email includes:
+Email me at [jess.thompson@glasgow.ac.uk](mailto:jess.thompson@glasgow.ac.uk). It helps if your email includes:
 
 - a little about who you are and what stage you're at
 - what you'd like to work on, or which of my projects or papers caught your interest
 - for students and postdocs: your CV, when you would hope to start, and whether you have funding or plan to apply for it
-
-<!-- TODO: replace the Oxford email (no forwarding after the move) with the Glasgow address once it exists. -->
